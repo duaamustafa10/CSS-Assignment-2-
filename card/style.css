@@ -1,0 +1,378 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(117, 205, 117);
+}
+
+/* main  */
+.container {
+    height: 600px;
+    width: 800px;
+    background-color: white;
+    margin: 5% auto;
+    border-radius: 10px;
+    position: relative;
+}
+
+/* side card */
+.card {
+    height: 500px;
+    width: 50%;
+    background-color: greenyellow;
+    position: absolute;
+    left: -10%;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    top: 30px;
+
+}
+
+.card img {
+    position: absolute;
+    right: 2%;
+    top: -50px;
+    height: 120%;
+    width: 150%;
+    filter: drop-shadow(0px 4px 8px rgb(99, 97, 97));
+}
+
+.card i {
+    color: white;
+    font-size: 150%;
+    margin-top: 3%;
+}
+
+/* top icon */
+.topicon-1 {
+    margin-left: 3%;
+
+}
+
+.topicon-2 {
+    margin-left: 80%;
+}
+
+
+/* side card bottom */
+.box {
+    height: 15%;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+}
+
+.apple-img img {
+    height: 80%;
+    width: 17%;
+    padding: 1%;
+    border: 2px black solid;
+    margin-top: 55px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.img1 {
+    margin-right: 5%;
+}
+
+.img2 {
+    margin-right: 28%;
+}
+
+.img3 {
+    margin-right: 51%;
+}
+
+.img4 {
+    margin-right: 75%;
+}
+
+
+/*  upper text */
+
+.container h1 {
+    position: absolute;
+    margin-top: 90px;
+    margin-left: 370px;
+
+}
+
+sup {
+    position: absolute;
+    margin-top: 130px;
+    margin-left: 370px;
+}
+
+sub {
+    position: absolute;
+    margin-top: 130px;
+    margin-left: 400px;
+}
+
+.rupee {
+    position: absolute;
+    margin-top: 40px;
+    font-size: medium;
+    margin-left: -20%;
+}
+
+.price {
+    position: absolute;
+    margin-top: 170px;
+    margin-left: 400px;
+    font-size: 400%;
+    color: red;
+}
+
+/* color img */
+
+.color {
+    position: absolute;
+    margin-top: 250px;
+    font-size: medium;
+    margin-left: 370px;
+
+}
+
+.color-img {
+    position: absolute;
+    margin-top: 280px;
+    margin-left: 370px;
+
+}
+
+.color-img img {
+    height: 50px;
+    width: 50px;
+    filter: drop-shadow(0px 4px 8px rgb(60, 60, 60));
+}
+
+.color-img img:hover {
+    box-shadow: (0px 4px 8px rgb(178, 174, 174));
+    background-color: white;
+    border-radius: 5%;
+    border: 2px black solid;
+}
+
+/* benefits */
+.benefits {
+    position: absolute;
+    margin-top: 340px;
+    font-size: medium;
+    margin-left: 370px;
+
+}
+
+ul {
+    position: absolute;
+    margin-top: 370px;
+    font-size: medium;
+    margin-left: 385px;
+}
+
+/* button */
+.btn {
+    position: absolute;
+    margin-top: 500px;
+    margin-left: 370px;
+    text-align: center;
+    padding: 20px;
+    width: 170px;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+
+}
+
+/*   RESPONSIVE MEDIA QUERIES   */
+/* LARGE TABLETS 992px */
+@media (max-width:992px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .card {
+        width: 35%;
+        left: 5%;
+    }
+
+
+
+}
+
+/* TABLETS 768px */
+@media(max-width: 768px) {
+    .container {
+        width: 90%;
+        height: auto;
+
+    }
+
+
+    .card {
+        width: 90%;
+        left: 5%;
+        position: relative;
+    }
+
+    .card img {
+        width: 120%;
+        right: -60px;
+    }
+
+    .apple-img img {
+        width: 20%;
+        right: 0px;
+    }
+
+    .container h1,
+    sup,
+    sub,
+    .price,
+    .color,
+    .color-img,
+    .benefits,
+    ul,
+    .btn {
+        position: relative;
+
+    }
+
+
+    .container h1 {
+        margin-left: 20%;
+        padding-top: 5%;
+    }
+
+    sup {
+        margin-left: 20%;
+        margin-top: 10px;
+    }
+
+    sub {
+        margin-left: 0%;
+
+    }
+
+    .price {
+        margin-top: 20px;
+        margin-left: 25%;
+    }
+
+    .rupee {
+        margin-left: -3%;
+
+    }
+
+    .color {
+        margin-top: 20px;
+        margin-left: 20%;
+    }
+
+    .color-img {
+        margin-top: 10px;
+        margin-left: 20%;
+    }
+
+    .benefits {
+        margin-top: 20px;
+        margin-left: 20%;
+    }
+
+    ul {
+        margin-top: 10px;
+        margin-left: 20%;
+    }
+
+    .btn {
+        margin-top: 20px;
+        margin-left: 25%;
+    }
+
+}
+
+
+
+/* SMALL MOBILE 668px */
+@media (max-width: 668px) {
+    .container {
+        width: 90%;
+
+
+    }
+
+    .card img {
+        width: 120%;
+        right: -10px;
+    }
+
+    .apple-img img {
+        width: 20%;
+    }
+
+    .color-img img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .container h1 {
+        margin-left: 25%;
+        padding-top: 5%;
+    }
+
+    sup {
+        margin-left: 25%;
+        margin-top: 10px;
+    }
+
+    sub {
+        margin-left: 0%;
+
+    }
+
+    .price {
+        margin-top: 20px;
+        margin-left: 27%;
+    }
+
+    .rupee {
+        margin-left: -3%;
+
+    }
+
+    .color {
+        margin-top: 20px;
+        margin-left: 25%;
+    }
+
+    .color-img {
+        margin-top: 10px;
+        margin-left: 25%;
+    }
+
+    .benefits {
+        margin-top: 20px;
+        margin-left: 25%;
+    }
+
+    ul {
+        margin-top: 10px;
+        margin-left: 25%;
+    }
+
+    .btn {
+        margin-top: 20px;
+        margin-left: 30%;
+    }
+
+}

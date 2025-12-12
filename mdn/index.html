@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDN</title>
+    <!-- font weasome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./large.css" media="(max-width:1200px)">
+    <link rel="stylesheet" href="./medium.css" media="(max-width:992px)">
+    <link rel="stylesheet" href="./tablet.css" media="(max-width:768px)">
+    <link rel="stylesheet" href="./small.css" media="(max-width:600px)">
+    <link rel="stylesheet" href="./mobile.css" media="(max-width:480px)">
+</head>
+
+<body>
+    <header>
+
+        <div class="top">
+            <p>Learn front-end development with high quality, interactive courses from <a href="">Scrimba</a></p>
+        </div>
+        <div class="empty">
+        </div>
+        <div class="main">
+            <div class="logo">
+                <img src="logo1.png" alt="logo">
+
+            </div>
+            <div class="nav">
+                <nav class="navbar">
+                    <!-- HTML MENU -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">HTML<i class="fa-solid fa-caret-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Elements</a></li>
+                            <li><a href="#">Gobal attributes</a></li>
+                            <li><a href="#">Attributes</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- CSS MENU -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">CSS<i class="fa-solid fa-caret-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Properties</a></li>
+                            <li><a href="#">Selectors</a></li>
+                            <li><a href="#">Values</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- JS MENU -->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">JavaScript<i class="fa-solid fa-caret-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Expressions & operators</a></li>
+                            <li><a href="#">Functions</a></li>
+                            <li><a href="#">Statments & declarations</a></li>
+                        </ul>
+                    </li>
+                </nav>
+            </div>
+            <div class="btn-icon">
+                <div class="search-btn">
+                    <input type="text" placeholder="Search furniture" class="search-input">
+                    <span class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </span>
+                </div>
+                <div><i class="fa-solid fa-download"></i></div>
+            </div>
+
+
+        </div>
+        <div class="header-bottom">
+            <span> Web<i class="fa-solid fa-right-long"></i></span>
+            <span> HTML<i class="fa-solid fa-right-long"></i></span>
+            <span>Reference<i class="fa-solid fa-right-long"></i></span>
+            <span>Elements<i class="fa-solid fa-right-long"></i></span>
+        </div>
+    </header>
+    <!-- content -->
+    <section class="wrapper">
+        <!-- left -->
+        <div class="left">
+            <div class="left-content">
+                <div class="filter-btn">
+                    <input type="text" placeholder="Filter" class="filter-input">
+                    <span class="filter-icon">
+                        <i class="fa-solid fa-filter"></i>
+                    </span>
+                </div>
+                <h3>HTML</h3>
+                <div class="sidebar">
+                    <details>
+                        <summary>Guides</summary>
+                        <ul>
+                            <li><a href="#">Cheatsheet</a></li>
+                            <li><a href="#">Comments</a></li>
+                            <li><a href="#">Constraint validation</a></li>
+                            <li><a href="#">Content categories</a></li>
+                            <li><a href="#">Date and time formats</a></li>
+                            <li><a href="#">Microdata</a></li>
+                            <li><a href="#">Microformats</a></li>
+                            <li><a href="#">Quirks and standards modes</a></li>
+                            <li><a href="#">Responsive images</a></li>
+                        </ul>
+                    </details>
+                </div>
+                <div class="sidebar2">
+                    <h3>How to</h3>
+                    <ul>
+                        <li><a href="#">Define terms with HTML</a></li>
+                        <li><a href="#">Use data attributes</a></li>
+                        <li><a href="#">Use cross-origin images</a></li>
+                        <li><a href="#">Add a hitmap on top of an image</a></li>
+                        <li><a href="#">Author fast-loading HTML pages</a></li>
+                        <li><a href="#">Add JavaScript</a></li>
+                    </ul>
+
+                </div>
+                <div class="sidebar3">
+                    <a href="">
+                        <h3>Reference</h3>
+                    </a>
+                    <details>
+                        <summary>Elements</summary>
+                        <ul>
+                            <li> <a href="#" class="code-tag">&lt;html&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;base&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;head&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;body&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;del&gt;</a></li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>Attributes</summary>
+                        <ul>
+                            <li> <a href="#" class="code-tag">&lt;html&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;base&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;head&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;body&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;del&gt;</a></li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>Global attributes</summary>
+                        <ul>
+                            <li> <a href="#" class="code-tag">&lt;html&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;base&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;head&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;body&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;del&gt;</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>accesskey</summary>
+                        <ul>
+                            <li> <a href="#" class="code-tag">&lt;html&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;base&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;head&gt;</a></li>
+                            <li><a href="#" class="code-tag">&lt;body&gt;</a></li>
+                            <li> <a href="#" class="code-tag">&lt;del&gt;</a></li>
+                        </ul>
+                    </details>
+
+                </div>
+            </div>
+        </div>
+        <!-- middle -->
+        <div class="middle">
+            <div id="topic1">
+                <h2>HTML elements reference</h2>
+                <p>
+                    This page lists all the <a href="">HTML elements</a>, which are created using <a href="">tags</a>.
+                </p>
+                <p>They are grouped by function to help you find what you have in mind easily. An alphabetical list of
+                    all
+                    elements is provided in the sidebar on every element's page as well as this one</p>
+                <div class="note">
+                    <p><i class="fa-solid fa-circle-exclamation"></i><strong>Note:</strong> For more information about
+                        the
+                        basics of HTML elements and attributes, see
+                        <a href="#">Anatomy of an HTML element</a>.
+                    </p>
+                </div>
+            </div>
+            <div id="topic2">
+                <h2>Main root</h2>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;html&gt;</a>
+                        </td>
+                        <td>
+                            Represents the root (top-level element) of an HTML document, so it is also referred
+                            to as the <em>root element</em>. All other elements must be descendants of this element.
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+            <div id="topic3">
+                <h2>Document metadata</h2>
+                <p>Metadata contains information about the page. This includes information about styles, scripts and
+                    data to help software (<a href="">search engines, browsers</a>, etc.) use and render the page.
+                    Metadata for
+                    styles
+                    and scripts may be defined in the page or linked to another file that has the information.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;base&gt;</a>
+                        </td>
+                        <td>
+                            Specifies the base URL to use for all relative URLs in a document. There can be only one
+                            such element in a document. </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;head&gt;</a>
+                        </td>
+                        <td>
+                            Contains machine-readable information (metadata) about the document, like its title,
+                            <a href=""> scripts</a>, and <a href=""> style sheets</a>.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;link&gt;</a>
+                        </td>
+                        <td>
+                            Specifies relationships between the current document and an external resource. This element
+                            is most commonly used to link to CSS but is also used to establish site icons (both
+                            "favicon" style icons and icons for the home screen and apps on mobile devices) among other
+                            things. </td>
+                    </tr>
+
+                </table>
+
+            </div>
+            <div id="topic4">
+                <h2>Sectioning root</h2>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;body&gt;</a>
+                        </td>
+                        <td>
+                            Represents the content of an HTML document. There can be only one such element in a
+                            document. </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic5">
+                <h2>Content sectioning</h2>
+                <p>Content sectioning elements allow you to organize the document content into logical pieces. Use
+                    the
+                    sectioning elements to create a broad outline for your page content, including header and footer
+                    navigation, and heading elements to identify sections of content.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;address&gt;</a>
+                        </td>
+                        <td>
+                            Indicates that the enclosed HTML provides contact information for a person or people, or for
+                            an organization. </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;article&gt;</a>
+                        </td>
+                        <td>
+                            Represents a self-contained composition in a document, page, application, or site, which is
+                            intended to be independently distributable or reusable (e.g., in syndication). Examples
+                            include a forum post, a magazine or newspaper article, a blog entry, a product card, a
+                            user-submitted comment, an interactive widget or gadget, or any other independent item of
+                            content.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;aside&gt;</a>
+                        </td>
+                        <td>
+                            Represents a portion of a document whose content is only indirectly related to the
+                            document's main content. Asides are frequently presented as sidebars or call-out boxes.</td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div id="topic6">
+                <h2>Text content</h2>
+                <p>Use HTML text content elements to organize blocks or sections of content placed between the
+                    opening
+
+                    <a href="#" class="code-tag">&lt;body&gt;</a> and closing <a href="#"
+                        class="code-tag">&lt;/body&gt;</a> tags. Important for <a href="">accessibility</a> and <a
+                        href="">SEO</a>, these elements
+                    identify the
+                    purpose or structure of that content.
+                </p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;blockquote&gt;</a>
+                        </td>
+                        <td>
+                            Indicates that the enclosed text is an extended quotation. Usually, this is rendered
+                            visually by indentation. A URL for the source of the quotation may be given using the cite
+                            attribute, while a text representation of the source can be given using the<a href="#"
+                                class="code-tag">&lt;cite&gt;</a> element.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;dd&gt;</a>
+                        </td>
+                        <td>
+                            Provides the description, definition, or value for the preceding term<a href="#"
+                                class="code-tag">(&lt;dt&gt;)</a> in a description list <a href="#"
+                                class="code-tag">(&lt;dl&gt;)</a>. </td>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;div&gt;</a>
+                        </td>
+                        <td>
+                            The generic container for flow content. It has no effect on the content or layout until
+                            styled in some way using CSS (e.g., styling is directly applied to it, or some kind of
+                            layout model like <a href="">flexbox</a> is applied to its parent element). </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div id="topic7">
+                <h2>Inline text semantics</h2>
+                <p>Use the HTML inline text semantic to define the meaning, structure, or style of a word, line, or any
+                    arbitrary piece of text.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;a&gt;</a>
+                        </td>
+                        <td>
+                            Together with its href attribute, creates a hyperlink to web pages, files, email addresses,
+                            locations within the current page, or anything else a URL can address.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;abbr&gt;</a>
+                        </td>
+                        <td>Represents an abbreviation or acronym.</td>
+                    </tr>
+                </table>
+
+            </div>
+            <div id="topic8">
+                <h2>Image and multimedia</h2>
+                <p>HTML supports various multimedia resources such as images, audio, and video.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;area&gt;</a>
+                        </td>
+                        <td>
+                            Defines an area inside an image map that has predefined clickable areas. An image map allows
+                            geometric areas on an image to be associated with<a href=""> hyperlink</a>.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;audio&gt;</a>
+                        </td>
+                        <td>
+                            Used to embed sound content in documents. It may contain one or more audio sources,
+                            represented using the src attribute or the source element: the browser will choose the most
+                            suitable one. It can also be the destination for streamed media, using a <a href="">
+                                MediaStream</a>.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;img&gt;</a>
+                        </td>
+                        <td>
+                            Embeds an image into the document.</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic9">
+                <h2>Embedded content</h2>
+                <p>In addition to regular multimedia content, HTML can include a variety of other content, even if it's
+                    not always easy to interact with.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;body&gt;</a>
+                        </td>
+                        <td>
+                            Represents the content of an HTML document. There can be only one such element in a
+                            document. </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;iframe&gt;</a>
+                        </td>
+                        <td>
+                            Represents a nested browsing context, embedding another HTML page into the current one.
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic10">
+                <h2>SVG and MathML</h2>
+                <p>You can embed <a href="">SVG</a> and <a href="">MathML</a> content directly into HTML documents,
+                    using the <a href="#" class="code-tag">&lt;svg&gt;</a> and <a href="#"
+                        class="code-tag">&lt;math&gt;</a>
+                    elements.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;svg&gt;</a>
+                        </td>
+                        <td>
+                            Container defining a new coordinate system and <a>viewport herf</a>. It is used as the
+                            outermost element of SVG documents, but it can also be used to embed an SVG fragment inside
+                            an SVG or HTML
+                            document.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;math&gt;</a>
+                        </td>
+                        <td>
+                            The top-level element in MathML. Every valid MathML instance must be wrapped in it. In
+                            addition, you must not nest a second <a href="#" class="code-tag">&lt;math&gt;</a> element
+                            in another, but you can have an
+                            arbitrary number of other child elements in it. </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic11">
+                <h2>Scripting</h2>
+                <p>To create dynamic content and Web applications, HTML supports the use of scripting languages, most
+                    prominently JavaScript. Certain elements support this capability.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;canvas&gt;</a>
+                        </td>
+                        <td>
+                            Container element to use with either the <a href="">canvas scripting API</a> or the<a
+                                href=""> WebGL API</a> to draw
+                            graphics and animations.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;nonscript&gt;</a>
+                        </td>
+                        <td>
+                            Defines a section of HTML to be inserted if a script type on the page is unsupported or if
+                            scripting is currently turned off in the browser.</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic12">
+                <h2>Demarcating edits</h2>
+                <p>These elements let you provide indications that specific parts of the text have been altered.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;del&gt;</a>
+                        </td>
+                        <td>
+                            Represents a range of text that has been deleted from a document. This can be used when
+                            rendering "track changes" or source code diff information, for example. The <a href="#"
+                                class="code-tag">&lt;ins&gt;</a> element
+                            can be used for the opposite purpose: to indicate text that has been added to the
+                            document.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;ins&gt;</a>
+                        </td>
+                        <td>
+                            Represents a range of text that has been added to a document. You can use the <a href="#"
+                                class="code-tag">&lt;del&gt;</a> element
+                            to similarly represent a range of text that has been deleted from the document.</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic13">
+                <h2>Table content</h2>
+                <p>The elements here are used to create and handle tabular data.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;caption&gt;</a>
+                        </td>
+                        <td>
+                            Specifies the caption (or title) of a table. </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;col&gt;</a>
+                        </td>
+                        <td>
+                            Defines one or more columns in a column group represented by its implicit or explicit parent
+                            <a href="#" class="code-tag">&lt;colgroup&gt;</a> element. The
+                            <a href="#" class="code-tag">&lt;col&gt;</a> element is only valid as a child of a
+                            <a href="#" class="code-tag">&lt;colgroup&gt;</a> element that has no <a href="">span</a>
+                            attribute defined.
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic14">
+                <h2>Forms</h2>
+                <p>HTML provides several elements that can be used together to create forms that the user can fill out
+                    and submit to the website or application. Further information about this available in the <a
+                        href="">HTML forms
+                        guide </a>.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;buttons&gt;</a>
+                        </td>
+                        <td>
+                            An interactive element activated by a user with a mouse, keyboard, finger, voice command, or
+                            other assistive technology. Once activated, it performs an action, such as submitting a <a
+                                href="">form</a>
+                            or opening a dialog.</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic15">
+                <h2>Interactive elements</h2>
+                <p>HTML offers a selection of elements that help to create interactive user interface objects.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;detail&gt;</a>
+                        </td>
+                        <td>
+                            Creates a disclosure widget in which information is visible only when the widget is toggled
+                            into an "open" state. A summary or label must be provided using the <a href="#"
+                                class="code-tag">&lt;Summmary&gt;</a>
+                            element.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;dialoge&gt;</a>
+                        </td>
+                        <td>
+                            Represents a dialog box or other interactive component, such as a dismissible alert,
+                            inspector, or subwindow.
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic16">
+                <h2>Web Components</h2>
+                <p>Web Components is an HTML-related technology that makes it possible to, essentially, create and use
+                    custom elements as if it were regular HTML. In addition, you can create custom versions of standard
+                    HTML elements.</p>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;slot&gt;</a>
+                        </td>
+                        <td>
+                            Part of the <a href="">Web Components</a> technology suite, this element is a placeholder
+                            inside a web
+                            component that you can fill with your own markup, which lets you create separate DOM trees
+                            and present them together. </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;template&gt;</a>
+                        </td>
+                        <td>
+                            A mechanism for holding HTML that is not to be rendered immediately when a page is loaded
+                            but may be instantiated subsequently during runtime using JavaScript. </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="topic17">
+                <h2>Obsolete and deprecated elements</h2>
+                <div class="warning">
+                    <p><i class="fa-solid fa-circle-exclamation"></i> These are old HTML elements that are deprecated
+                        and should not be used.<strong>You should never use them in new projects, and you should replace
+                            them in old projects as soon as you can.</strong> They are listed here for completeness
+                        only.
+
+                    </p>
+                </div>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" class="code-tag">&lt;body&gt;</a>
+                        </td>
+                        <td>
+                            Represents the content of an HTML document. There can be only one such element in a
+                            document. </td>
+                    </tr>
+                </table>
+
+
+            </div>
+        </div>
+        <!-- right -->
+        <div class="right">
+            <h2>In this article</h2>
+            <!-- links -->
+            <li><a href="#1">Main root</a></li>
+            <li><a href="#2">Document metadata</a></li>
+            <li><a href="#3">Sectioning root</a></li>
+            <li><a href="#4">Content sectioning</a></li>
+            <li><a href="#5">Text content</a></li>
+            <li><a href="#6">Inline text semanticst</a></li>
+            <li><a href="#7">Image and multimedia</a></li>
+            <li><a href="#8">Embedded content</a></li>
+            <li><a href="#9">SVG and MathML</a></li>
+            <li><a href="#10">Scripting</a></li>
+            <li><a href="#11">Demarcating edits</a></li>
+            <li><a href="#12">Table content</a></li>
+            <li><a href="#13">Forms</a></li>
+            <li><a href="#14">Interactive elements</a></li>
+            <li><a href="#15">Web Components</a></li>
+            <li><a href="#16">Obsolete and deprecated elements</a></li>
+        </div>
+
+    </section>
+    <footer>
+        <div class="footer-1">
+            <div class="footer-img">
+                <img src="logo1.png" alt="">
+                <P>
+                    Your blueprint for a better internet.
+                </P>
+                <div class="icon">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-solid fa-wifi"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="footer-content">
+                <div class="list">
+                    <h3>MDN</h3>
+                    <li><a>About</a></li>
+                    <li><a>Blog</a></li>
+                    <li><a>MDN Plus</a></li>
+                    <li><a>Product help</a></li>
+                </div>
+
+                <div class="list">
+                    <h3>Contribute</h3>
+                    <li><a>MDN Community</a></li>
+                    <li><a>Writing Guidlines</a></li>
+                    <li><a>MDN Discord</a></li>
+                    <li><a>MDN on GitHub</a></li>
+                </div>
+                <div class="list">
+
+                    <h3>Developers</h3>
+                    <li><a>Guides</a></li>
+                    <li><a>Tutorils</a></li>
+                    <li><a>Glossary</a></li>
+                    <li><a>Hacks blogs</a></li>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-2">
+            <p>Visit<a> Mozilla Corporation’s</a> not-for-profit parent, the <a>Mozilla Foundation</a>.
+                Portions of this content are ©1998–2025 by individual mozilla.org contributors. Content available
+                under <a>a Creative Commons license</a>.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

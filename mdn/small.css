@@ -1,0 +1,74 @@
+/* header */
+.main {
+    padding-left: 10px;
+    padding-right: 20px;
+}
+
+.top {
+    font-size: 12px;
+
+}
+
+.nav {
+    margin-right: 25px;
+
+}
+
+.nav-link {
+    padding: 5px;
+    font-size: 14px;
+}
+
+.logo img {
+    width: 75px;
+    height: auto;
+}
+
+.search-btn {
+    margin-right: 10px;
+}
+
+.search-input {
+    width: 120px;
+    height: 35px;
+    border-radius: 25px;
+    padding: 5px 5px;
+    font-size: 12px;
+}
+
+.search-icon {
+    font-size: 14px;
+}
+
+
+.middle h2 {
+    font-size: 28px;
+}
+
+.middle p {
+    font-size: 16px;
+}
+
+
+.wrapper{
+    padding-right: 0;
+    padding-left: 0;
+  
+ }
+.left,
+.right {
+    display: none; 
+}
+
+/* footer */
+
+
+.footer-1 {
+    flex-direction: column;
+
+}
+
+.footer-content {
+    padding-bottom: 20px;
+
+}
